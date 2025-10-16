@@ -1,0 +1,6 @@
+streamlit
+pickle
+nltk
+stopwords
+string
+PorterStemmer
